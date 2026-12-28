@@ -3,6 +3,7 @@ name: CI
 on:
   push:
     branches:
+      - ci/stepped2
       - master
       - "2.9"
   pull_request:
